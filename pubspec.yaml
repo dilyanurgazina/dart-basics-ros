@@ -1,0 +1,13 @@
+name: dart_basics_ros
+description: >-
+  Учебный проект по курсу Stepik 127625 "iOS, Android или
+  кроссплатформенность? Основы Dart". Консольное приложение учёта
+  успеваемости студентов: модели, сервисы, JSON-хранилище, тесты.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  test: ^1.24.0
